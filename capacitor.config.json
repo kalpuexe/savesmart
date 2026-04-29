@@ -1,0 +1,22 @@
+{
+  "appId": "com.savesmart.app",
+  "appName": "SaveSmart",
+  "webDir": "build",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#080810",
+    "allowMixedContent": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0,
+      "backgroundColor": "#080810"
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#080810"
+    }
+  }
+}

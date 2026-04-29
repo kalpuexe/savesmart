@@ -1,0 +1,9 @@
+{
+  "short_name": "SaveSmart",
+  "name": "SaveSmart - AI Financial Co-Pilot",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#080810",
+  "background_color": "#080810",
+  "orientation": "portrait"
+}
